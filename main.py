@@ -36,7 +36,7 @@ from niceterminalui import (
     print_result_box,
     print_completion_message
 )
-from utils import generate_mermaid_diagram, handle_interrupt
+from utils import handle_interrupt
 import os
 from datetime import datetime
 
